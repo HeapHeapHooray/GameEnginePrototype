@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Window.cpp" />
+    <ClCompile Include="maths\Quaternion.cpp" />
+    <ClCompile Include="maths\vec2.cpp" />
+    <ClCompile Include="maths\vec3.cpp" />
+    <ClCompile Include="maths\vec4.cpp" />
+    <ClCompile Include="maths\mat4.cpp" />
+    <ClCompile Include="graphics\Shader.cpp" />
+    <ClCompile Include="graphics\VertexArrayExplicit.cpp" />
+    <ClCompile Include="graphics\VertexArray.cpp" />
+    <ClCompile Include="graphics\IndexBuffer.cpp" />
+    <ClCompile Include="graphics\VertexBuffer.cpp" />
+    <ClCompile Include="graphics\Mesh.cpp" />
+    <ClCompile Include="graphics\VertexBufferLayout.cpp" />
+    <ClCompile Include="utils\FileReader.cpp" />
+    <ClCompile Include="graphics\OBJModel.cpp" />
+    <ClCompile Include="Bitmap.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Window.h" />
+    <ClInclude Include="maths\maths.h" />
+    <ClInclude Include="maths\Quaternion.h" />
+    <ClInclude Include="maths\vec2.h" />
+    <ClInclude Include="maths\vec3.h" />
+    <ClInclude Include="maths\vec4.h" />
+    <ClInclude Include="maths\mat4.h" />
+    <ClInclude Include="graphics\Shader.h" />
+    <ClInclude Include="graphics\VertexArrayExplicit.h" />
+    <ClInclude Include="graphics\VertexArray.h" />
+    <ClInclude Include="graphics\Buffer.h" />
+    <ClInclude Include="graphics\IndexBuffer.h" />
+    <ClInclude Include="graphics\VertexBuffer.h" />
+    <ClInclude Include="graphics\Mesh.h" />
+    <ClInclude Include="graphics\VertexBufferLayout.h" />
+    <ClInclude Include="graphics\OBJLoader.h" />
+    <ClInclude Include="utils\FileReader.h" />
+    <ClInclude Include="graphics\OBJModel.h" />
+    <ClInclude Include="Bitmap.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="stanford_dragon.txt" />
+    <Text Include="stanford_bunny.txt" />
+    <Text Include="utah_teapot2.txt" />
+    <Text Include="cube.txt" />
+  </ItemGroup>
+</Project>

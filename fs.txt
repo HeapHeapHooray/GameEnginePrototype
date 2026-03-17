@@ -1,0 +1,16 @@
+#version 120
+
+varying vec3 outColor;
+varying vec3 Normal;
+varying vec3 fragPos;
+		void main()
+{
+vec3 lightdir = normalize(vec3(0,0f,2f)-fragPos);
+vec3 diffuse = vec3(1)*max(dot(normalize(Normal),normalize(lightdir)),0.0)*0.25;
+vec3 ambient = vec3(0.61f);
+vec3 viewDir = normalize(vec3(0,0f,1)-fragPos);
+vec3 reflectDir = reflect(-lightdir,normalize(Normal));
+float spec = pow(max(dot(viewDir, reflectDir), 0.0),32);
+vec3 specular = 0.25f * spec * vec3(1);  
+gl_FragColor = vec4((diffuse+ambient)*vec3(1)+vec3(specular),1.0);
+}

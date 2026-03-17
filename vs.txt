@@ -1,0 +1,17 @@
+#version 120
+
+attribute vec3 position;
+attribute vec3 vertColor;
+attribute vec3 normal;
+varying vec3 outColor;
+varying vec3 Normal;
+varying vec3 fragPos;
+uniform mat4 model_matrix;
+uniform mat4 pvm_matrix;
+void main()
+{
+outColor = position;
+fragPos = (vec4(position,1.0f)*model_matrix).xyz;
+Normal = vec3(vec4(normal,1.0f)*model_matrix);
+gl_Position = vec4(position,1.0)*pvm_matrix;
+}
